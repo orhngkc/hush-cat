@@ -1,0 +1,5 @@
+:root{color-scheme:dark}
+body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:24px 20px 60px;background:#1b1236;color:#e9e3ff}
+header{display:flex;gap:16px;align-items:center;margin-bottom:20px}header img{border-radius:14px}header h1{margin:0;font-size:26px}header p{margin:0;color:#b9add9}
+h1{font-size:24px;color:#ffd27a}h2{font-size:18px;margin:26px 0 4px;color:#fff}p{margin:6px 0}a{color:#5ff0e0}nav a{margin-right:14px}
+hr{margin:44px 0;border:0;border-top:1px solid #44337a}footer{margin-top:48px;color:#a294c8;font-size:14px}
